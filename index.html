@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Landing Page</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg: #f5f7fb;
+            --text: #1d1e2c;
+            --accent: #5c6ac4;
+            --accent-dark: #4a58a3;
+            --card: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+            background: linear-gradient(145deg, var(--bg), #ffffff);
+            color: var(--text);
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 3rem 1.5rem 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: clamp(2.5rem, 6vw, 3.5rem);
+            margin: 0;
+        }
+
+        header p {
+            max-width: 640px;
+            margin: 1rem auto 0;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        main {
+            display: grid;
+            gap: 1.5rem;
+            padding: 0 1.5rem 3rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        section {
+            background: var(--card);
+            border-radius: 1.25rem;
+            padding: 2rem;
+            box-shadow: 0 25px 60px rgba(92, 106, 196, 0.15);
+        }
+
+        section h2 {
+            margin-top: 0;
+        }
+
+        .highlight {
+            display: inline-block;
+            padding: 0.35rem 0.9rem;
+            border-radius: 999px;
+            background: rgba(92, 106, 196, 0.1);
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        ul {
+            padding-left: 1.25rem;
+            line-height: 1.6;
+        }
+
+        .cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            margin-top: 1.25rem;
+            padding: 0.85rem 1.5rem;
+            border-radius: 999px;
+            background: var(--accent);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 15px 30px rgba(92, 106, 196, 0.35);
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .cta:hover {
+            background: var(--accent-dark);
+            transform: translateY(-1px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem 3rem;
+            color: rgba(29, 30, 44, 0.65);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 720px) {
+            section {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <span class="highlight">Fresh Vibes - Big Ideas</span>
+        <h1>Build experiences people remember.</h1>
+        <p>
+            This single-page layout keeps things simple while still feeling modern. Use it as a lightweight starting point
+            for your next concept, landing page, or quick prototype.
+        </p>
+    </header>
+
+    <main>
+        <section>
+            <h2>What you get</h2>
+            <ul>
+                <li>Clean, responsive layout that looks great anywhere.</li>
+                <li>Soft gradients paired with bold accents for a modern aesthetic.</li>
+                <li>Simple structure that is easy to extend with more sections.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Why it works</h2>
+            <p>
+                A minimal hero message keeps focus on the core value proposition. Supporting sections reinforce the story without
+                overwhelming visitors with too many choices or buttons.
+            </p>
+            <a class="cta" href="#contact">Get Started &gt;</a>
+        </section>
+
+        <section id="contact">
+            <h2>Want to add more?</h2>
+            <p>
+                Drop in more cards for testimonials, showcase recent projects, or plug in a newsletter form. The layout was built to
+                scale with whatever you imagine next.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        Crafted with care - Customize freely
+    </footer>
+</body>
+</html>
